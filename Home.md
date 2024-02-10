@@ -1,8 +1,8 @@
 ## Getting Started
 
-To get started with fcnui, follow these steps:
+To get started with `fcnui`, follow these steps:
 
-1. **Install fcnui**:
+1. **Install `fcnui`**:
     - Install `fcnui` as a Dart global dependency by running the following command:
 
     ```bash
@@ -21,8 +21,8 @@ To get started with fcnui, follow these steps:
 
    This command creates a `fcnui.json` file, which is used to manage components, and prompts you to select the components library (default is `/lib/components`).
 
-3. **Add fcnui_base dependency**:
-    - Inside your Flutter project, add `fcnui_base` from pub.dev as a dependency. You can do this by running:
+3. **Add `fcnui_base` dependency**:
+    - Inside your Flutter project, add `fcnui_base` from [pub.dev](https://pub.dev/packages/fcnui_base) as a dependency. You can do this by running:
 
     ```bash
     flutter pub add fcnui_base
@@ -35,6 +35,7 @@ To get started with fcnui, follow these steps:
     ThemeProvider(
       builder: (context, vm) => MaterialApp(
         // Configure theme, dark theme, and theme mode as needed
+        // theme: vm.theme, //Optional. Enables fcnui theme to affect whole application
         title: 'Your App Title',
         home: YourHomePage(),
       ),
@@ -52,4 +53,4 @@ To get started with fcnui, follow these steps:
 
    Replace `[component_name]` with the name of the component you want to add.
 
-That's it! You're now ready to leverage the power of fcnui in your projects. Happy coding!
+That's it! You're now ready to leverage the power of `fcnui` in your projects. Happy coding!
