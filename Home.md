@@ -1,6 +1,6 @@
 ## Getting Started
 
-To get started with flutter_cn_ui, follow these steps:
+To get started with fcnui, follow these steps:
 
 1. **Install fcnui**:
     - Install `fcnui` as a Dart global dependency by running the following command:
@@ -13,19 +13,19 @@ To get started with flutter_cn_ui, follow these steps:
 
 2. **Initialize your Flutter project**:
     - Navigate to your Flutter project directory.
-    - Run the following command to initialize flutter_cn_ui:
+    - Run the following command to initialize fcnui:
 
     ```bash
     fcnui init
     ```
 
-   This command creates a `flutter_cn_ui.json` file, which is used to manage components, and prompts you to select the components library (default is `/lib/components`).
+   This command creates a `fcnui.json` file, which is used to manage components, and prompts you to select the components library (default is `/lib/components`).
 
-3. **Add flutter_cn_ui_package dependency**:
-    - Inside your Flutter project, add `flutter_cn_ui_package` from pub.dev as a dependency. You can do this by running:
+3. **Add fcnui_base dependency**:
+    - Inside your Flutter project, add `fcnui_base` from pub.dev as a dependency. You can do this by running:
 
     ```bash
-    flutter pub add flutter_cn_ui_package
+    flutter pub add fcnui_base
     ```
 
 4. **Wrap MaterialApp/CupertinoApp with ThemeProvider**:
@@ -41,7 +41,7 @@ To get started with flutter_cn_ui, follow these steps:
     );
     ```
 
-   Optionally, you can use `flutter_cn_theme` as your default theme. If not needed, simply wrap it.
+   Optionally, you can use `fcnui` as your default theme. If not needed, simply wrap it.
 
 5. **Start adding components**:
     - Begin adding components to your project by running the following command:
@@ -52,4 +52,4 @@ To get started with flutter_cn_ui, follow these steps:
 
    Replace `[component_name]` with the name of the component you want to add.
 
-That's it! You're now ready to leverage the power of flutter_cn_ui in your projects. Happy coding!
+That's it! You're now ready to leverage the power of fcnui in your projects. Happy coding!
