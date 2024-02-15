@@ -1,4 +1,7 @@
+# [DOCUMENTATION LINK](https://fcnui.shoh.dev)
+
 ## Getting Started
+
 
 To get started with `fcnui`, follow these steps:
 
